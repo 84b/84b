@@ -9,7 +9,9 @@ I've loved programming since I was 12. Mostly C++, Python and reverse engineerin
 
 - **12:** started out making game cheats, on games like AssaultCube
 - **13:** hopped into malware analysis
-- **Now:** looking for bugs in DeFi smart contracts and reporting them privately
+- **17:** got into smart contracts, looking for bugs in DeFi and reporting them privately
+
+People look down on vibecoding. My goal is to turn it into something good: **vibedefending**. Same tools, pointed at protecting people.
 
 ## Projects
 
